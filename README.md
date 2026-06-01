@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Shubham Yadav
 
-<!--
-**Shubham-svg-ux/Shubham-svg-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎓 B.Tech Student
+- 🤖 Interested in Machine Learning and NLP
+- 🐍 Python Developer
+- 📊 Learning Data Science
+- 🚀 Looking for ML Internship Opportunities
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Machine Learning
+- Pandas
+- NumPy
+- Scikit-Learn
+- NLTK
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Movie Review Sentiment Analysis
+- Spam Detection System
+- House Price Prediction
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/shubham-yadav-2929b1308
+- Email: s.shubhamyadav2006@gmail.com
